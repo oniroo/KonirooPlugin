@@ -1,0 +1,7 @@
+name: KonirooPlugin
+version: '0.1.0'
+main: com.oniroo.plugin.KonirooPlugin
+api-version: '1.21'
+prefix: Koniroo
+authors: [ Oniroo ]
+description: Koniroo plugin for Oniroo's Minecraft Server
