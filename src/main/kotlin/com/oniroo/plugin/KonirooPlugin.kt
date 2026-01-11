@@ -1,7 +1,8 @@
 package com.oniroo.plugin
 
-import com.oniroo.event.InvincibleOnJoin
-import com.oniroo.event.SleepOneMakeDay
+import com.oniroo.listener.OnJoin
+import com.oniroo.listener.OnPlayerDamage
+import com.oniroo.listener.OnSleep
 import org.bukkit.plugin.java.JavaPlugin
 
 class KonirooPlugin : JavaPlugin() {
@@ -24,7 +25,8 @@ class KonirooPlugin : JavaPlugin() {
     private fun registerEvents() {
         val pm = server.pluginManager
 
-        pm.registerEvents(InvincibleOnJoin, this)
-        pm.registerEvents(SleepOneMakeDay, this)
+        pm.registerEvents(OnJoin, this)
+        pm.registerEvents(OnPlayerDamage, this)
+        pm.registerEvents(OnSleep, this)
     }
 }
