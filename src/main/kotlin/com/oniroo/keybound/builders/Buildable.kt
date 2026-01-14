@@ -11,6 +11,7 @@ interface Buildable<T> {
     val target: T
     val container: PersistentDataContainer
 
+    @Suppress("unused")
     fun ability(plugin: Plugin, key: String) {
         container.set(
             NamespacedKey(plugin, "ability"),

@@ -12,6 +12,7 @@ class BlockBuilder(private val plugin: Plugin, override val target: Block) : Bui
     private val state = target.state as TileState
     override val container = state.persistentDataContainer
 
+    @Suppress("unused")
     fun ability(key: String) {
         container.set(NamespacedKey(plugin, "ability"), PersistentDataType.STRING, key)
     }
