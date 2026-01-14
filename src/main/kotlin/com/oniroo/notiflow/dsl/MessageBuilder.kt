@@ -7,7 +7,7 @@ import com.oniroo.notiflow.core.message.MessageTypes
 import com.oniroo.notiflow.dsl.builder.SoundConfigBuilder
 import com.oniroo.notiflow.dsl.builder.TitleConfigBuilder
 
-@NotiflowDSL
+@NotiflowDSL @Suppress("unused")
 class MessageBuilder {
     var type: MessageTypes = MessageTypes.PASS
     var message: String? = null
