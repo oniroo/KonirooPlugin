@@ -10,7 +10,7 @@ class InvinciblePlayer(val targetPlayer: Player) {
         fun isInvincible(targetPlayer: Player) = invinciblePlayers.contains(targetPlayer)
     }
 
-    fun makeInvincible(player: Player = targetPlayer) = invinciblePlayers.add(player)
+    fun makeInvincible(player: Player = targetPlayer) = invinciblePlayers += player
 
     fun makeInvincibleFor(second: Int, player: Player = targetPlayer) {
         makeInvincible(player)
